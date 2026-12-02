@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jon-torlen.github.io/huella-canina/sitemap.xml
